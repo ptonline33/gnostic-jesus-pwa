@@ -1,0 +1,14 @@
+iA Writer Quattro S — bundled for this app
+==========================================
+
+Copyright 2018 Information Architects Inc.
+
+Licensed under the SIL Open Font License, Version 1.1
+https://openfontlicense.org/open-font-license-official-text/
+
+Source: https://github.com/iaolo/iA-Fonts
+Files:
+  iAWriterQuattroS-Regular.ttf
+  iAWriterQuattroS-Italic.ttf
+  iAWriterQuattroS-Bold.ttf
+  iAWriterQuattroS-BoldItalic.ttf

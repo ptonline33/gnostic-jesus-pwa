@@ -1,0 +1,513 @@
+{
+  "title": "The Gnostic Jesus",
+  "subtitle": "Plain-English guides to Jesus in the canonical gospels and Gnostic texts",
+  "updated": "2026-12-19",
+  "notice": "Educational summaries written for this app. They are original retellings, not translations. Short phrases in quotation marks are paraphrases unless the chapter says otherwise. Labels such as “Canonical text”, “Gnostic text”, and “Interpretation” tell you what kind of claim you are reading.",
+  "sections": [
+    {
+      "id": "gospels",
+      "title": "Jesus in the Canonical Gospels",
+      "subtitle": "The starting point: Mark, Matthew, Luke and John",
+      "icon": "📖",
+      "accent": "#BE3F50",
+      "chapters": [
+        {
+          "title": "Who Jesus Is in the Four Gospels",
+          "label": "Canonical text",
+          "paragraphs": [
+            "Before asking what Gnostic writers did with Jesus, it helps to know what the four familiar gospels say. Mark introduces him as a teacher and healer who moves through Galilee announcing that God's kingdom is near. Matthew presents him as the son of David and the child of a virgin, linking his life to Israel's story. Luke stresses his mercy toward outsiders, the poor, women, and sinners. John opens with a hymn about the Word becoming flesh, and gives Jesus the most explicit divine language of the four.",
+            "These are not four identical reports. They are four carefully shaped testimonies, written for different communities and written decades after the events they describe. That does not make them worthless; it means a careful reader asks what each writer is emphasizing. Mark's Jesus is often urgent and secretive. Matthew's is a new Moses teaching from a mountain. Luke's is the compassionate stranger who eats with the wrong people. John's is the light of God walking into darkness.",
+            "This app starts here so later texts can be compared rather than substituted. When a Gnostic gospel calls Jesus a revealer of hidden knowledge, that claim lands differently if you already know the canonical Jesus as the crucified and risen Lord. The two portraits overlap, but they are not the same portrait. Keeping both in view is the whole point of reading with discernment."
+          ],
+          "reflection": "Which portrait of Jesus in the four gospels feels most familiar to you, and which detail surprises you?"
+        },
+        {
+          "title": "The Teachings: Kingdom, Mercy and the Poor",
+          "label": "Canonical text",
+          "paragraphs": [
+            "The central message of the canonical Jesus is the kingdom of God: not a geographic place, but the reality of God's rule breaking into ordinary life. In Mark he says the time is fulfilled and the kingdom has come near. In Luke he tells a story about a good Samaritan, a prodigal son, and a rich man who cannot let go of his wealth. In Matthew the Sermon on the Mount blesses the poor in spirit, the meek, and the peacemakers.",
+            "His teaching is not only a set of ideas. It is a way of seeing. The last become first. The lost sheep matters more than the ninety-nine who stayed. A mustard seed grows into something larger than its beginning. Questions about purity and Sabbath are answered by pointing to mercy and human need. The point is not that the law is evil, but that love is the reading key to the law.",
+            "This baseline matters because some Gnostic texts will sound radically different. They will speak of light, knowledge, sleep, and awakening more than of neighbor-love and tables set for the poor. Neither theme should be flattened into the other. A good comparison lets the canonical Jesus be fully Jewish, fully human, and fully proclaimed as Lord before turning to the voices that reinterpret him."
+          ],
+          "reflection": "What does 'kingdom of God' mean in your own words after reading this chapter?"
+        },
+        {
+          "title": "The Cross and the Empty Tomb",
+          "label": "Canonical text",
+          "paragraphs": [
+            "Every canonical gospel makes the cross central. Jesus is betrayed, abandoned, mocked, and executed under Roman authority. The writers do not hide the scandal. Mark ends his earliest version with women fleeing the tomb in fear; Matthew and Luke add appearances of the risen Jesus; John gives a long garden scene with Mary Magdalene and a breakfast on the shore with Peter. The empty tomb is not a decoration. It is the hinge on which the stories turn.",
+            "Different traditions interpret the cross differently. Matthew links it to prophecy and covenant. Luke shows Jesus forgiving those who kill him. John describes the cross as a lifting up, a moment when the Son of Man is glorified. Paul, writing earlier than the gospels, calls it foolishness to some and the power of God to others. The point is that the early church did not remember a sage who merely taught; it remembered a crucified Messiah who was declared alive.",
+            "Gnostic texts do not all deny the cross. Some reinterpret it as a release of the spiritual element from the body, or as a cosmic event rather than a historical execution. When you meet those texts, notice the difference: is the cross a real suffering in history, or a symbol for awakening? That question will become one of the main fault lines in later chapters."
+          ],
+          "reflection": "Why do you think the cross, rather than the teachings alone, became the center of early Christian memory?"
+        },
+        {
+          "title": "John's High Christology",
+          "label": "Canonical text",
+          "paragraphs": [
+            "John's gospel is the bridge to many later questions. Its prologue calls Jesus the Word, says all things were made through him, and declares that the Word became flesh and dwelt among us. Jesus speaks of being sent by the Father, of doing the Father's works, of laying down his life and taking it up again. The famous 'I am' sayings place him in the divine name revealed to Moses. This is not simply a moral teacher talking about God; it is a claim about God's own presence in him.",
+            "At the same time John is deeply concrete. Jesus washes feet, weeps at a tomb, asks a woman for water, and eats breakfast with friends. The high language and the ordinary scenes are not separate layers. For John, the glory of God is revealed precisely in the towel, the cross, and the wound that Thomas touches. The spiritual and the physical are held together, not split apart.",
+            "Gnostic readings often push in the opposite direction, treating the body as a container to escape. That does not mean every Gnostic text is anti-body; the traditions are diverse. But John's insistence that the Word became flesh is a useful anchor. Whenever a later text says the true Jesus could not suffer or did not have a real body, you can measure that claim against this gospel and ask what is being gained and what is being lost."
+          ],
+          "reflection": "What is the difference between saying Jesus was 'sent by God' and saying Jesus was 'God's Word made flesh'?"
+        }
+      ]
+    },
+    {
+      "id": "thomas",
+      "title": "The Gospel of Thomas",
+      "subtitle": "A collection of sayings, not a narrative",
+      "icon": "🗣️",
+      "accent": "#14B9B5",
+      "chapters": [
+        {
+          "title": "A Gospel of Sayings, Not a Story",
+          "label": "Gnostic text · Thomas",
+          "paragraphs": [
+            "The Gospel of Thomas reads like a notebook of Jesus' sayings rather than a biography. It has no birth story, no miracles, no Last Supper, and no crucifixion narrative. It opens by calling itself a collection of hidden sayings and promises that whoever finds the meaning will not taste death. The text was found in the Nag Hammadi library in 1945, though pieces of it were known earlier from papyrus fragments.",
+            "Many of its sayings sound familiar. There are parables about a mustard seed, a lost sheep, and a householder, plus lines about the kingdom that resemble material in the canonical gospels. Other sayings are strange to Christian ears: a boy measuring a fish, a woman who hides leaven, a call to become alone and poor. Scholars debate whether Thomas preserves independent early traditions, reworks known gospel material, or represents a later community that valued Jesus as a revealer of hidden wisdom.",
+            "The safest way to read Thomas is neither to dismiss it nor to treat it as a fifth gospel. It is a window into a Jesus tradition that emphasized private interpretation and inner transformation. Its lack of a passion story is striking. Where Mark and John make the cross unavoidable, Thomas pushes the reader toward a saying that might unlock life. That difference is the beginning of the comparison."
+          ],
+          "reflection": "How is a sayings gospel different from a story gospel, and what does that change about the kind of Jesus you meet?"
+        },
+        {
+          "title": "The Kingdom Within and Around You",
+          "label": "Gnostic text · Thomas",
+          "paragraphs": [
+            "One of the best-known lines in Thomas says the kingdom is inside you and outside you; when you know yourselves, you will be known, and you will realize that you are children of the living Father. The movement is inward before it is outward. The kingdom is not awaited as a catastrophe from the sky; it is recognized as a present reality once a person awakens to who they truly are.",
+            "That does not mean Thomas teaches a modern self-help spirituality. The 'self' to be known is not the consumer self choosing a lifestyle. It is the deep identity hidden in the noise of ordinary life, obscured by distraction, wealth, and social status. The sayings repeatedly strip away what people rely on: clothes, family, possessions, reputation. What remains is a naked dependence on the source of life.",
+            "Compare this with Luke, where Jesus says the kingdom of God is in your midst, and with Matthew, where the kingdom is like a treasure hidden in a field. The overlap is real: both point to a present, hidden reality. The emphasis differs: the canonical texts tie the kingdom to mercy, repentance, and the poor, while Thomas ties it to knowing and awakening. Holding both emphases keeps the reading honest."
+          ],
+          "reflection": "What do you think 'knowing yourselves' means in this context — and how is it different from simply feeling good about yourself?"
+        },
+        {
+          "title": "Who Do You Say That I Am?",
+          "label": "Gnostic text · Thomas",
+          "paragraphs": [
+            "In the canonical gospels, Jesus asks his disciples who people say he is, then asks who they say he is. Peter answers that he is the Messiah. Thomas preserves a similar exchange but pushes it further. After the disciples report a range of answers — prophet, angel, teacher — Jesus asks Thomas himself, and Thomas is described as having seen the truth. The point is not a correct title but a transformed perception.",
+            "This is typical of Thomas. Titles are not rejected, but they are unstable. 'Messiah' can mean a political deliverer; 'Son of Man' can mean a heavenly figure; 'Rabbi' can mean a teacher among teachers. The text wants the reader to move beyond labels into the experience of recognition. To know Jesus is not to recite the right name but to perceive what has been hidden in plain sight.",
+            "That makes Thomas attractive to readers who distrust creedal formulas, but it also creates a problem. A pure focus on inner recognition can detach faith from history, community, and the cross. The canonical Peter confesses a real person who suffers and is raised. Thomas' Thomas sees something he cannot quite name. Both are valuable questions; they are not the same answer."
+          ],
+          "reflection": "Which matters more in this chapter: the title you give Jesus or the way you perceive him? Why?"
+        },
+        {
+          "title": "Mary, Thomas and the Question of Authority",
+          "label": "Gnostic text · Thomas",
+          "paragraphs": [
+            "Thomas does something unusual with authority. It gives a prominent role to Thomas, often called Didymus, the twin. It also includes a saying in which Mary Magdalene is described as a woman who will be made male and enter the kingdom. Interpretations vary widely. Some read this as adoption into a status reserved for men; others see it as a critique of gender hierarchy in the language of the ancient world. Either way, the line is not a casual compliment.",
+            "The text also warns that the sayings will be misunderstood and that leaders may teach without entering the kingdom. There is suspicion of visible institution and confidence in the hidden meaning of Jesus' words. This is not a democratic free-for-all: interpretation is treated as disciplined and risky. The promise of life is paired with the warning that many will stumble over the very words that offer life.",
+            "Reading these sayings alongside the canonical Gospels raises hard questions about who gets to speak for Jesus. Mary Magdalene is first witness to the resurrection in John and a follower who supports Jesus in Luke. In Thomas and Mary she becomes a visionary and a teacher. The shift is not only about women; it is about where authority is located — in an office, in a text, in an experience, or in a community's discernment."
+          ],
+          "reflection": "Where does this chapter say authority is located, and where would the canonical gospels locate it?"
+        }
+      ]
+    },
+    {
+      "id": "philip",
+      "title": "The Gospel of Philip",
+      "subtitle": "Symbols, sacraments and the companion",
+      "icon": "💍",
+      "accent": "#c8e967",
+      "chapters": [
+        {
+          "title": "A Gospel of Symbols and Sacraments",
+          "label": "Gnostic text · Philip",
+          "paragraphs": [
+            "The Gospel of Philip is not a narrative either. It is a collection of reflections, short aphorisms, and ritual explanations. It speaks of water, oil, bread, wine, marriage, and the bridal chamber as signs of a hidden reality. The text is associated with a Valentinian milieu, a branch of Gnostic Christianity that was intellectually sophisticated and deeply symbolic.",
+            "Its world is sacramental. A ritual is not merely a reminder; it is a participation in something real. Baptism is linked to cleansing and rebirth. Anointing is linked to the name of Jesus. The eucharist is spoken of as receiving the flesh and blood of the Son of Man. Yet the language is also theatrical and cryptic, as if the writer expects an initiate to recognize more than a newcomer can.",
+            "This is why Philip can feel both familiar and alien. The sacraments sound like Christian worship; the interpretations sound like a secret drama. A careful reader should not collapse the two. The text witnesses to a community that saw ordinary ritual elements as doors into cosmic truth. That is different from saying the rituals were fake, and different again from saying the cosmic claims are self-evident."
+          ],
+          "reflection": "What does it mean to call a ritual a 'participation' rather than a 'reminder'?"
+        },
+        {
+          "title": "Mary Magdalene as 'The Companion'",
+          "label": "Gnostic text · Philip",
+          "paragraphs": [
+            "The most discussed line in Philip says that the companion of the Savior is Mary Magdalene, and that Jesus loved her more than the other disciples and kissed her on the mouth. The text is fragmentary at this point, so the exact sense is debated. What is clear is that Philip gives Mary an intimate and symbolic role that goes well beyond the brief mentions in the canonical gospels.",
+            "The word 'companion' can carry the sense of a close associate, a spouse, or the counterpart of a heavenly pairing. In the symbolic world of Philip, male and female are images of a larger unity. Mary becomes the one who stands closest to the revealer, and the kiss becomes a sign of transmitted life or knowledge. Readers should resist both extremes: turning the line into a tabloid romance, or flattening it into a vague platonic compliment.",
+            "This chapter is also a reminder that the Bible's silence is not the same as agreement. The canonical texts do not say much about Mary's later life. Later texts fill that space with visions, journeys, and authority claims. Those texts tell us as much about the communities that wrote them as about Mary herself. That is not a reason to ignore them; it is a reason to read them slowly and label what kind of claim each one is making."
+          ],
+          "reflection": "Why do you think later communities were drawn to tell more about Mary Magdalene?"
+        },
+        {
+          "title": "Union, Light and the Bridal Chamber",
+          "label": "Gnostic text · Philip",
+          "paragraphs": [
+            "Philip repeatedly returns to the idea of union. Male and female, believer and beloved, earth and heaven, the present person and the hidden self are all drawn toward a unity that the text calls the bridal chamber. This is not merely human marriage. It is a picture of restoration: the scattered fragments of existence gathered back into the wholeness intended by the Father.",
+            "Light is the other great image. The text speaks of people who are shining with light, of the cross as a stake that holds the believer, and of the name that protects. The imagery is dense because the writer assumes a reader initiation into a symbolic system. A single phrase can carry baptism, marriage, death, and cosmic geography at once. That density is part of the appeal and part of the difficulty.",
+            "Compared with John, Philip shifts the emphasis from the Word made flesh to the hidden union behind visible things. John's 'I am' sayings and foot-washing are concrete; Philip's bridal chamber and kiss are symbolic. Both can be read as ways of saying that closeness to Jesus changes identity. But the change described in Philip is less about moral imitation and more about awakening into a different order of reality."
+          ],
+          "reflection": "Which image in this chapter best expresses 'union' to you — marriage, light, naming, or something else? Why?"
+        }
+      ]
+    },
+    {
+      "id": "mary",
+      "title": "Mary Magdalene and the Gospel of Mary",
+      "subtitle": "Witness, visionary and contested memory",
+      "icon": "🌅",
+      "accent": "#ff7f41",
+      "chapters": [
+        {
+          "title": "Mary Magdalene in the Canonical Gospels",
+          "label": "Canonical text",
+          "paragraphs": [
+            "In the canonical gospels Mary Magdalene is introduced as a woman from whom Jesus cast out seven demons. She is then listed among the women who followed and supported him. In Mark she is present at the cross and is the first to see the empty tomb. In John she comes to the tomb alone, mistakes Jesus for the gardener, and recognizes him when he says her name. She is sent to tell the others that he is risen.",
+            "Over time Mary acquired a reputation that the gospels themselves do not give her. She became conflated with the unnamed sinful woman who anoints Jesus in Luke and with Mary of Bethany in John. Later preaching sometimes turned her into a symbol of repentance. Modern readers often push back the other way, imagining her as a hidden equal of the apostles. Both moves should be handled carefully: the texts are richer than the legends built on them.",
+            "The starting fact is strong enough without exaggeration. Mary is the first resurrection witness in the most widely read gospel tradition. She sees, recognizes, and is sent. That is already a substantial role. When the Gospel of Mary later gives her a vision and a teaching role, it is developing a seed that was present in the canonical story, even if it develops it in a very different direction."
+          ],
+          "reflection": "What is the strongest thing the canonical gospels actually say about Mary Magdalene?"
+        },
+        {
+          "title": "The Gospel of Mary: A Vision After the Cross",
+          "label": "Gnostic text · Mary",
+          "paragraphs": [
+            "The Gospel of Mary survives in a Coptic manuscript found at Cairo, with small Greek fragments also known. Its opening resembles the post-resurrection dialogues of other texts: the risen Jesus appears to the disciples and tells them not to grieve, because his Father has sent him and he is going away. The disciples ask questions about the world and the path of the soul. Then the narrative turns: Peter asks Mary to tell what she saw.",
+            "Mary describes a vision in which she sees the Savior and asks how the soul journeys after death. The answer maps a path through powers and states of being toward rest. The point is not a literal travelogue but an instruction in what the soul must relinquish: fear, desire, ignorance, and the attachments that bind it to the lower world. The goal is a return to the source from which the soul came.",
+            "The text ends with a dispute. Some disciples object that Mary's teaching is not like the others. Andrew says he does not believe she said these things. Peter asks whether Jesus really spoke privately to a woman and whether the disciples should listen to her. Levi answers sharply, saying that if the Savior made her worthy, who are they to reject her. That argument is the heart of the document's reception history."
+          ],
+          "reflection": "Why does the dispute about Mary's authority matter as much as the vision itself?"
+        },
+        {
+          "title": "The Soul's Journey and the Question of Authority",
+          "label": "Gnostic text · Mary",
+          "paragraphs": [
+            "Mary's vision offers a map of the soul's ascent. The soul is not asked to climb by moral achievement alone. It is asked to recognize what is not its own and let it go. Each power it meets is a mirror: desire, wickedness, ignorance, jealousy. The movement is toward simplicity, toward the one thing needed. This is classic gnostic soteriology — knowledge as the form of salvation — expressed in the language of a journey.",
+            "The authority question sits beside the vision. Peter and Andrew represent a concern about public teaching and the reliability of private revelation. Levi represents the claim that the Savior's own choice overrides the disciples' suspicion. The text does not resolve this by a vote. It leaves the reader with a tension between a recognized circle of leaders and a woman who has seen the risen Lord and speaks from that encounter.",
+            "This is why the Gospel of Mary is valuable historically. It shows that early Christianity was not a single, smooth agreement about who could teach and how. The analysis is not 'the church was wrong and Mary was right,' nor the reverse. It is a witness to a conversation that mattered. Reading it with the canonical gospels lets you see both the shared story of the resurrection and the different claims built on it."
+          ],
+          "reflection": "How would you weigh a private vision against a public office when both claim to speak for Jesus?"
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "title": "The Nag Hammadi World",
+      "subtitle": "What 'Gnostic' meant and how the canon formed",
+      "icon": "🏺",
+      "accent": "#9147a8",
+      "chapters": [
+        {
+          "title": "What 'Gnostic' Actually Means",
+          "label": "Historical context",
+          "paragraphs": [
+            "The word gnostic comes from the Greek word for knowledge, gnosis. In the second and third centuries it was used for people and movements that claimed a special saving knowledge. But 'Gnosticism' was not one religion with one handbook. It was a family of Christian, Jewish, and Hellenistic currents that shared certain family resemblances: a divine spark in the human person, a material world that is flawed or confusing, and a revealer who awakens the spark.",
+            "The word is also contested. Some scholars prefer to speak of 'gnostic movements' or specific groups such as Valentinians and Sethians, because 'Gnosticism' can make diverse texts look more uniform than they are. Not every text at Nag Hammadi is Gnostic. Not every Gnostic text despises the body. The label is a tool, not a verdict. Used carelessly, it becomes a way of dismissing texts as weird; used carefully, it helps describe a set of questions ancient writers were asking.",
+            "For a reader of Jesus texts, the key question is soteriology: what saves? Canonical Christianity generally centers on the cross, resurrection, faith, baptism, and a life of love. Gnostic texts often center on awakening to an identity hidden from the world. The two can overlap, but they are not interchangeable. Keeping that distinction clear prevents the common mistake of treating any mystical language as automatically Gnostic."
+          ],
+          "reflection": "Why is it risky to treat all 'mystical' or 'secret' texts as one single thing called Gnosticism?"
+        },
+        {
+          "title": "The Nag Hammadi Library: A Library in the Sand",
+          "label": "Historical context",
+          "paragraphs": [
+            "In 1945 a farmer and his family found a large jar near Nag Hammadi in Egypt. Inside were thirteen codices containing more than fifty texts, many of them Christian, Jewish, or Hermetic works that had been lost to ordinary church history. The collection includes the Gospel of Thomas, the Gospel of Philip, the Gospel of Mary, the Apocryphon of John, and the Hypostasis of the Archons. It is one of the most important archaeological discoveries for understanding late antiquity.",
+            "The texts were copied in the fourth century, but many were composed much earlier. A codex found in Egypt does not automatically prove that a saying goes back to Jesus, any more than a late manuscript of Matthew provesMatthew was written in the fourth century. Dating the copy and dating the tradition are different tasks. Scholars compare language, style, parallels, and theological development to estimate when the underlying material took shape.",
+            "The library changed the conversation because it gave direct access to voices that had mostly survived in the writings of opponents. Before Nag Hammadi, many people knew Gnosticism through Irenaeus and other critics. After the discovery, the texts could speak for themselves. That does not make every claim in themtrue or every canonical claim obsolete. It means the map of early Christianity became more complicated and more interesting."
+          ],
+          "reflection": "What is the difference between dating a manuscript and dating the traditions inside it?"
+        },
+        {
+          "title": "Docetism, Valentinus and the Many Faces of Gnosticism",
+          "label": "Historical context",
+          "paragraphs": [
+            "One charge leveled against some Gnostic Christians was docetism: the claim that Jesus only seemed to have a real body and only seemed to suffer. The word comes from the Greek for 'seem.' Irenaeus and others attacked this view because it undermined the incarnation and the cross. The charge was sometimes applied broadly, but the surviving texts show a range of positions. Some deny a real human body; others insist on a spiritual body that is still real in its own order.",
+            "Valentinus, a teacher active in Rome in the second century, built an elaborate Christian mythology of realms, emanations, and a fallen wisdom. His followers produced texts like the Gospel of Philip and the Gospel of Truth. They used Scripture, baptism, and the cross, but interpreted them through a drama of separation and return. To outsiders this looked like Greek philosophy baptized; to insiders it was a way of holding divine transcendence and human longing together.",
+            "Sethian texts such as the Apocryphon of John tell a different story, with a high God, a mistaken lower creator, and the descent of a revealer who awakens humanity from ignorance. The details vary dramatically. This is why a single sentence like 'Gnostics hated the body' is unsafe. A better summary: many Gnostic texts treat the visible world as a problem to be interpreted, and Jesus as the key that decodes it."
+          ],
+          "reflection": "What does 'docetism' claim, and why did early church writers consider it dangerous?"
+        },
+        {
+          "title": "How the Canon Took Shape",
+          "label": "Historical context",
+          "paragraphs": [
+            "The New Testament was not dropped from the sky as a finished list. Churches received and used many writings: the four gospels, Paul's letters, the Acts, Revelation, and a number of other gospels and apocalypses. By the fourth century, bishops and councils increasingly recognized a core collection that matched apostolic origin, widespread use, and consistency with the rule of faith. The process was gradual, local at first, and often contested at the edges.",
+            "Texts like Thomas, Philip, and Mary were known to some Christian communities but were not included in the canon. That does not mean they were all invented yesterday or that every copy was heretical. It means the churches that defined the canon did not judge them suitable as public Scripture read in worship. Sometimes the reason was date, sometimes authorship, sometimes theology, sometimes simply lack of broad use.",
+            "For a modern reader, 'canon' and 'apocrypha' are not synonyms for 'true' and 'false.' They are categories about reception and authority. The canonical gospels remain the baseline for Christian liturgy and doctrine. The Gnostic texts remain priceless evidence of other ways ancient people imagined Jesus, salvation, and the self. Reading both with clear labels is more honest than pretending either set is simple."
+          ],
+          "reflection": "Why is it more accurate to say a book was 'recognized' as canonical than 'chosen' by a single vote?"
+        }
+      ]
+    },
+    {
+      "id": "discernment",
+      "title": "Reading With Discernment",
+      "subtitle": "Questions, comparisons and journaling",
+      "icon": "🧭",
+      "accent": "#FF7F41",
+      "chapters": [
+        {
+          "title": "Reading Without Sensationalism",
+          "label": "Interpretation",
+          "paragraphs": [
+            "Popular culture loves a secret: the real Jesus, the lost wife, the hidden gospel that overturns everything. That excitement can be harmless curiosity, but it can also flatten ancient texts into conspiracy stories. The first discipline is to let a text say what it actually says. Thomas does not narrate a scandalous life of Jesus. Philip does not prove a hidden marriage. Mary does not settle every question about women in ministry. Each text offers something narrower and stranger.",
+            "The second discipline is to distinguish description from endorsement. Saying 'this community believed such and such' is not the same as believing it yourself. A historical summary can be fair to a text without adopting its metaphysics. Likewise, noting that a canonical gospel makes a claim is not the same as proving that claim historically. Both kinds of reading require intellectual honesty about where the writer stands.",
+            "The third discipline is to keep humor and proportion. Ancient writers argued about real things, but the modern internet rewards certainty and outrage. A reflective reader can say: this is interesting, this is difficult, this is not settled, and I want to sit with it. That posture is not weak. It is the only posture that lets the material teach you something before you turn it into a weapon."
+          ],
+          "reflection": "Which sensational claim about Jesus have you heard, and what would a careful reading ask instead?"
+        },
+        {
+          "title": "Four Questions for Any Gospel",
+          "label": "Interpretation",
+          "paragraphs": [
+            "When you sit down with a text about Jesus, four questions help. First: what kind of writing is this — narrative, sayings collection, dialogue, apocalypse, or theological reflection? Second: what does it say about Jesus' body, suffering, and resurrection? Third: what does it say saves a person — faith, knowledge, ritual, awakening, mercy, or some combination? Fourth: who is allowed to know and teach, and how does the text treat women, outsiders, and leaders?",
+            "Apply those questions to Mark and then to Thomas and the contrast is immediate. Mark gives a story, a cross, an empty tomb, and a mixed group of followers who are often slow to understand. Thomas gives sayings, no passion, knowledge as recognition, and a teacher who praises the ones who have understood the hidden point. Neither reading is complete if you ignore the form of the writing. A poem and a trial transcript do not answer the same way.",
+            "These questions are not a filter for discarding texts. They are a way of listening for the shape of each witness. The goal is not to make every document agree. It is to know exactly where they differ so your own faith or curiosity can be examined rather than assumed. That is what discernment means in this app: not suspicion of everything, but clarity about everything."
+          ],
+          "reflection": "Pick one text you have read here and answer all four questions in a few sentences."
+        },
+        {
+          "title": "Journaling Your Own Reading",
+          "label": "Interpretation",
+          "paragraphs": [
+            "This app is built for slow reading, not speed. Each chapter ends with one question. You do not need a clever answer. A good journal entry often starts with a reaction: I expected X, but the text said Y. Or: this line comforts me, and I do not know why. Or: I distrust this text because it seems to make the body unimportant. Honest first reactions are better than polished conclusions.",
+            "Try writing in three passes. First, what did the text actually say? Second, what did I feel about it? Third, what question remains? Keeping those separate prevents a feeling from masquerading as an interpretation. If a chapter disturbed you, name the exact sentence that did it. If a chapter felt familiar, name the assumption it matched. Over time you will begin to see your own reading habits.",
+            "You can also build a small comparison table of your own: canonical gospels, Thomas, Philip, Mary. Columns might be 'Jesus' body', 'what saves', 'who teaches', and 'tone'. Fill one cell at a time. The point is not to produce a thesis. It is to notice that the ancient witnesses are diverse, and that your own place among them can be examined with the same care you bring to the texts."
+          ],
+          "reflection": "What is one assumption about Jesus that this app has complicated for you?"
+        }
+      ]
+    },
+    {
+      "id": "full",
+      "title": "Complete Edition",
+      "subtitle": "All chapters in one continuous reading sequence",
+      "icon": "✦",
+      "accent": "#c8e967",
+      "featured": true,
+      "chapters": [
+        {
+          "title": "Who Jesus Is in the Four Gospels",
+          "label": "Canonical text",
+          "paragraphs": [
+            "Before asking what Gnostic writers did with Jesus, it helps to know what the four familiar gospels say. Mark introduces him as a teacher and healer who moves through Galilee announcing that God's kingdom is near. Matthew presents him as the son of David and the child of a virgin, linking his life to Israel's story. Luke stresses his mercy toward outsiders, the poor, women, and sinners. John opens with a hymn about the Word becoming flesh, and gives Jesus the most explicit divine language of the four.",
+            "These are not four identical reports. They are four carefully shaped testimonies, written for different communities and written decades after the events they describe. That does not make them worthless; it means a careful reader asks what each writer is emphasizing. Mark's Jesus is often urgent and secretive. Matthew's is a new Moses teaching from a mountain. Luke's is the compassionate stranger who eats with the wrong people. John's is the light of God walking into darkness.",
+            "This app starts here so later texts can be compared rather than substituted. When a Gnostic gospel calls Jesus a revealer of hidden knowledge, that claim lands differently if you already know the canonical Jesus as the crucified and risen Lord. The two portraits overlap, but they are not the same portrait. Keeping both in view is the whole point of reading with discernment."
+          ],
+          "reflection": "Which portrait of Jesus in the four gospels feels most familiar to you, and which detail surprises you?",
+          "section": "Jesus in the Canonical Gospels"
+        },
+        {
+          "title": "The Teachings: Kingdom, Mercy and the Poor",
+          "label": "Canonical text",
+          "paragraphs": [
+            "The central message of the canonical Jesus is the kingdom of God: not a geographic place, but the reality of God's rule breaking into ordinary life. In Mark he says the time is fulfilled and the kingdom has come near. In Luke he tells a story about a good Samaritan, a prodigal son, and a rich man who cannot let go of his wealth. In Matthew the Sermon on the Mount blesses the poor in spirit, the meek, and the peacemakers.",
+            "His teaching is not only a set of ideas. It is a way of seeing. The last become first. The lost sheep matters more than the ninety-nine who stayed. A mustard seed grows into something larger than its beginning. Questions about purity and Sabbath are answered by pointing to mercy and human need. The point is not that the law is evil, but that love is the reading key to the law.",
+            "This baseline matters because some Gnostic texts will sound radically different. They will speak of light, knowledge, sleep, and awakening more than of neighbor-love and tables set for the poor. Neither theme should be flattened into the other. A good comparison lets the canonical Jesus be fully Jewish, fully human, and fully proclaimed as Lord before turning to the voices that reinterpret him."
+          ],
+          "reflection": "What does 'kingdom of God' mean in your own words after reading this chapter?",
+          "section": "Jesus in the Canonical Gospels"
+        },
+        {
+          "title": "The Cross and the Empty Tomb",
+          "label": "Canonical text",
+          "paragraphs": [
+            "Every canonical gospel makes the cross central. Jesus is betrayed, abandoned, mocked, and executed under Roman authority. The writers do not hide the scandal. Mark ends his earliest version with women fleeing the tomb in fear; Matthew and Luke add appearances of the risen Jesus; John gives a long garden scene with Mary Magdalene and a breakfast on the shore with Peter. The empty tomb is not a decoration. It is the hinge on which the stories turn.",
+            "Different traditions interpret the cross differently. Matthew links it to prophecy and covenant. Luke shows Jesus forgiving those who kill him. John describes the cross as a lifting up, a moment when the Son of Man is glorified. Paul, writing earlier than the gospels, calls it foolishness to some and the power of God to others. The point is that the early church did not remember a sage who merely taught; it remembered a crucified Messiah who was declared alive.",
+            "Gnostic texts do not all deny the cross. Some reinterpret it as a release of the spiritual element from the body, or as a cosmic event rather than a historical execution. When you meet those texts, notice the difference: is the cross a real suffering in history, or a symbol for awakening? That question will become one of the main fault lines in later chapters."
+          ],
+          "reflection": "Why do you think the cross, rather than the teachings alone, became the center of early Christian memory?",
+          "section": "Jesus in the Canonical Gospels"
+        },
+        {
+          "title": "John's High Christology",
+          "label": "Canonical text",
+          "paragraphs": [
+            "John's gospel is the bridge to many later questions. Its prologue calls Jesus the Word, says all things were made through him, and declares that the Word became flesh and dwelt among us. Jesus speaks of being sent by the Father, of doing the Father's works, of laying down his life and taking it up again. The famous 'I am' sayings place him in the divine name revealed to Moses. This is not simply a moral teacher talking about God; it is a claim about God's own presence in him.",
+            "At the same time John is deeply concrete. Jesus washes feet, weeps at a tomb, asks a woman for water, and eats breakfast with friends. The high language and the ordinary scenes are not separate layers. For John, the glory of God is revealed precisely in the towel, the cross, and the wound that Thomas touches. The spiritual and the physical are held together, not split apart.",
+            "Gnostic readings often push in the opposite direction, treating the body as a container to escape. That does not mean every Gnostic text is anti-body; the traditions are diverse. But John's insistence that the Word became flesh is a useful anchor. Whenever a later text says the true Jesus could not suffer or did not have a real body, you can measure that claim against this gospel and ask what is being gained and what is being lost."
+          ],
+          "reflection": "What is the difference between saying Jesus was 'sent by God' and saying Jesus was 'God's Word made flesh'?",
+          "section": "Jesus in the Canonical Gospels"
+        },
+        {
+          "title": "A Gospel of Sayings, Not a Story",
+          "label": "Gnostic text · Thomas",
+          "paragraphs": [
+            "The Gospel of Thomas reads like a notebook of Jesus' sayings rather than a biography. It has no birth story, no miracles, no Last Supper, and no crucifixion narrative. It opens by calling itself a collection of hidden sayings and promises that whoever finds the meaning will not taste death. The text was found in the Nag Hammadi library in 1945, though pieces of it were known earlier from papyrus fragments.",
+            "Many of its sayings sound familiar. There are parables about a mustard seed, a lost sheep, and a householder, plus lines about the kingdom that resemble material in the canonical gospels. Other sayings are strange to Christian ears: a boy measuring a fish, a woman who hides leaven, a call to become alone and poor. Scholars debate whether Thomas preserves independent early traditions, reworks known gospel material, or represents a later community that valued Jesus as a revealer of hidden wisdom.",
+            "The safest way to read Thomas is neither to dismiss it nor to treat it as a fifth gospel. It is a window into a Jesus tradition that emphasized private interpretation and inner transformation. Its lack of a passion story is striking. Where Mark and John make the cross unavoidable, Thomas pushes the reader toward a saying that might unlock life. That difference is the beginning of the comparison."
+          ],
+          "reflection": "How is a sayings gospel different from a story gospel, and what does that change about the kind of Jesus you meet?",
+          "section": "The Gospel of Thomas"
+        },
+        {
+          "title": "The Kingdom Within and Around You",
+          "label": "Gnostic text · Thomas",
+          "paragraphs": [
+            "One of the best-known lines in Thomas says the kingdom is inside you and outside you; when you know yourselves, you will be known, and you will realize that you are children of the living Father. The movement is inward before it is outward. The kingdom is not awaited as a catastrophe from the sky; it is recognized as a present reality once a person awakens to who they truly are.",
+            "That does not mean Thomas teaches a modern self-help spirituality. The 'self' to be known is not the consumer self choosing a lifestyle. It is the deep identity hidden in the noise of ordinary life, obscured by distraction, wealth, and social status. The sayings repeatedly strip away what people rely on: clothes, family, possessions, reputation. What remains is a naked dependence on the source of life.",
+            "Compare this with Luke, where Jesus says the kingdom of God is in your midst, and with Matthew, where the kingdom is like a treasure hidden in a field. The overlap is real: both point to a present, hidden reality. The emphasis differs: the canonical texts tie the kingdom to mercy, repentance, and the poor, while Thomas ties it to knowing and awakening. Holding both emphases keeps the reading honest."
+          ],
+          "reflection": "What do you think 'knowing yourselves' means in this context — and how is it different from simply feeling good about yourself?",
+          "section": "The Gospel of Thomas"
+        },
+        {
+          "title": "Who Do You Say That I Am?",
+          "label": "Gnostic text · Thomas",
+          "paragraphs": [
+            "In the canonical gospels, Jesus asks his disciples who people say he is, then asks who they say he is. Peter answers that he is the Messiah. Thomas preserves a similar exchange but pushes it further. After the disciples report a range of answers — prophet, angel, teacher — Jesus asks Thomas himself, and Thomas is described as having seen the truth. The point is not a correct title but a transformed perception.",
+            "This is typical of Thomas. Titles are not rejected, but they are unstable. 'Messiah' can mean a political deliverer; 'Son of Man' can mean a heavenly figure; 'Rabbi' can mean a teacher among teachers. The text wants the reader to move beyond labels into the experience of recognition. To know Jesus is not to recite the right name but to perceive what has been hidden in plain sight.",
+            "That makes Thomas attractive to readers who distrust creedal formulas, but it also creates a problem. A pure focus on inner recognition can detach faith from history, community, and the cross. The canonical Peter confesses a real person who suffers and is raised. Thomas' Thomas sees something he cannot quite name. Both are valuable questions; they are not the same answer."
+          ],
+          "reflection": "Which matters more in this chapter: the title you give Jesus or the way you perceive him? Why?",
+          "section": "The Gospel of Thomas"
+        },
+        {
+          "title": "Mary, Thomas and the Question of Authority",
+          "label": "Gnostic text · Thomas",
+          "paragraphs": [
+            "Thomas does something unusual with authority. It gives a prominent role to Thomas, often called Didymus, the twin. It also includes a saying in which Mary Magdalene is described as a woman who will be made male and enter the kingdom. Interpretations vary widely. Some read this as adoption into a status reserved for men; others see it as a critique of gender hierarchy in the language of the ancient world. Either way, the line is not a casual compliment.",
+            "The text also warns that the sayings will be misunderstood and that leaders may teach without entering the kingdom. There is suspicion of visible institution and confidence in the hidden meaning of Jesus' words. This is not a democratic free-for-all: interpretation is treated as disciplined and risky. The promise of life is paired with the warning that many will stumble over the very words that offer life.",
+            "Reading these sayings alongside the canonical Gospels raises hard questions about who gets to speak for Jesus. Mary Magdalene is first witness to the resurrection in John and a follower who supports Jesus in Luke. In Thomas and Mary she becomes a visionary and a teacher. The shift is not only about women; it is about where authority is located — in an office, in a text, in an experience, or in a community's discernment."
+          ],
+          "reflection": "Where does this chapter say authority is located, and where would the canonical gospels locate it?",
+          "section": "The Gospel of Thomas"
+        },
+        {
+          "title": "A Gospel of Symbols and Sacraments",
+          "label": "Gnostic text · Philip",
+          "paragraphs": [
+            "The Gospel of Philip is not a narrative either. It is a collection of reflections, short aphorisms, and ritual explanations. It speaks of water, oil, bread, wine, marriage, and the bridal chamber as signs of a hidden reality. The text is associated with a Valentinian milieu, a branch of Gnostic Christianity that was intellectually sophisticated and deeply symbolic.",
+            "Its world is sacramental. A ritual is not merely a reminder; it is a participation in something real. Baptism is linked to cleansing and rebirth. Anointing is linked to the name of Jesus. The eucharist is spoken of as receiving the flesh and blood of the Son of Man. Yet the language is also theatrical and cryptic, as if the writer expects an initiate to recognize more than a newcomer can.",
+            "This is why Philip can feel both familiar and alien. The sacraments sound like Christian worship; the interpretations sound like a secret drama. A careful reader should not collapse the two. The text witnesses to a community that saw ordinary ritual elements as doors into cosmic truth. That is different from saying the rituals were fake, and different again from saying the cosmic claims are self-evident."
+          ],
+          "reflection": "What does it mean to call a ritual a 'participation' rather than a 'reminder'?",
+          "section": "The Gospel of Philip"
+        },
+        {
+          "title": "Mary Magdalene as 'The Companion'",
+          "label": "Gnostic text · Philip",
+          "paragraphs": [
+            "The most discussed line in Philip says that the companion of the Savior is Mary Magdalene, and that Jesus loved her more than the other disciples and kissed her on the mouth. The text is fragmentary at this point, so the exact sense is debated. What is clear is that Philip gives Mary an intimate and symbolic role that goes well beyond the brief mentions in the canonical gospels.",
+            "The word 'companion' can carry the sense of a close associate, a spouse, or the counterpart of a heavenly pairing. In the symbolic world of Philip, male and female are images of a larger unity. Mary becomes the one who stands closest to the revealer, and the kiss becomes a sign of transmitted life or knowledge. Readers should resist both extremes: turning the line into a tabloid romance, or flattening it into a vague platonic compliment.",
+            "This chapter is also a reminder that the Bible's silence is not the same as agreement. The canonical texts do not say much about Mary's later life. Later texts fill that space with visions, journeys, and authority claims. Those texts tell us as much about the communities that wrote them as about Mary herself. That is not a reason to ignore them; it is a reason to read them slowly and label what kind of claim each one is making."
+          ],
+          "reflection": "Why do you think later communities were drawn to tell more about Mary Magdalene?",
+          "section": "The Gospel of Philip"
+        },
+        {
+          "title": "Union, Light and the Bridal Chamber",
+          "label": "Gnostic text · Philip",
+          "paragraphs": [
+            "Philip repeatedly returns to the idea of union. Male and female, believer and beloved, earth and heaven, the present person and the hidden self are all drawn toward a unity that the text calls the bridal chamber. This is not merely human marriage. It is a picture of restoration: the scattered fragments of existence gathered back into the wholeness intended by the Father.",
+            "Light is the other great image. The text speaks of people who are shining with light, of the cross as a stake that holds the believer, and of the name that protects. The imagery is dense because the writer assumes a reader initiation into a symbolic system. A single phrase can carry baptism, marriage, death, and cosmic geography at once. That density is part of the appeal and part of the difficulty.",
+            "Compared with John, Philip shifts the emphasis from the Word made flesh to the hidden union behind visible things. John's 'I am' sayings and foot-washing are concrete; Philip's bridal chamber and kiss are symbolic. Both can be read as ways of saying that closeness to Jesus changes identity. But the change described in Philip is less about moral imitation and more about awakening into a different order of reality."
+          ],
+          "reflection": "Which image in this chapter best expresses 'union' to you — marriage, light, naming, or something else? Why?",
+          "section": "The Gospel of Philip"
+        },
+        {
+          "title": "Mary Magdalene in the Canonical Gospels",
+          "label": "Canonical text",
+          "paragraphs": [
+            "In the canonical gospels Mary Magdalene is introduced as a woman from whom Jesus cast out seven demons. She is then listed among the women who followed and supported him. In Mark she is present at the cross and is the first to see the empty tomb. In John she comes to the tomb alone, mistakes Jesus for the gardener, and recognizes him when he says her name. She is sent to tell the others that he is risen.",
+            "Over time Mary acquired a reputation that the gospels themselves do not give her. She became conflated with the unnamed sinful woman who anoints Jesus in Luke and with Mary of Bethany in John. Later preaching sometimes turned her into a symbol of repentance. Modern readers often push back the other way, imagining her as a hidden equal of the apostles. Both moves should be handled carefully: the texts are richer than the legends built on them.",
+            "The starting fact is strong enough without exaggeration. Mary is the first resurrection witness in the most widely read gospel tradition. She sees, recognizes, and is sent. That is already a substantial role. When the Gospel of Mary later gives her a vision and a teaching role, it is developing a seed that was present in the canonical story, even if it develops it in a very different direction."
+          ],
+          "reflection": "What is the strongest thing the canonical gospels actually say about Mary Magdalene?",
+          "section": "Mary Magdalene and the Gospel of Mary"
+        },
+        {
+          "title": "The Gospel of Mary: A Vision After the Cross",
+          "label": "Gnostic text · Mary",
+          "paragraphs": [
+            "The Gospel of Mary survives in a Coptic manuscript found at Cairo, with small Greek fragments also known. Its opening resembles the post-resurrection dialogues of other texts: the risen Jesus appears to the disciples and tells them not to grieve, because his Father has sent him and he is going away. The disciples ask questions about the world and the path of the soul. Then the narrative turns: Peter asks Mary to tell what she saw.",
+            "Mary describes a vision in which she sees the Savior and asks how the soul journeys after death. The answer maps a path through powers and states of being toward rest. The point is not a literal travelogue but an instruction in what the soul must relinquish: fear, desire, ignorance, and the attachments that bind it to the lower world. The goal is a return to the source from which the soul came.",
+            "The text ends with a dispute. Some disciples object that Mary's teaching is not like the others. Andrew says he does not believe she said these things. Peter asks whether Jesus really spoke privately to a woman and whether the disciples should listen to her. Levi answers sharply, saying that if the Savior made her worthy, who are they to reject her. That argument is the heart of the document's reception history."
+          ],
+          "reflection": "Why does the dispute about Mary's authority matter as much as the vision itself?",
+          "section": "Mary Magdalene and the Gospel of Mary"
+        },
+        {
+          "title": "The Soul's Journey and the Question of Authority",
+          "label": "Gnostic text · Mary",
+          "paragraphs": [
+            "Mary's vision offers a map of the soul's ascent. The soul is not asked to climb by moral achievement alone. It is asked to recognize what is not its own and let it go. Each power it meets is a mirror: desire, wickedness, ignorance, jealousy. The movement is toward simplicity, toward the one thing needed. This is classic gnostic soteriology — knowledge as the form of salvation — expressed in the language of a journey.",
+            "The authority question sits beside the vision. Peter and Andrew represent a concern about public teaching and the reliability of private revelation. Levi represents the claim that the Savior's own choice overrides the disciples' suspicion. The text does not resolve this by a vote. It leaves the reader with a tension between a recognized circle of leaders and a woman who has seen the risen Lord and speaks from that encounter.",
+            "This is why the Gospel of Mary is valuable historically. It shows that early Christianity was not a single, smooth agreement about who could teach and how. The analysis is not 'the church was wrong and Mary was right,' nor the reverse. It is a witness to a conversation that mattered. Reading it with the canonical gospels lets you see both the shared story of the resurrection and the different claims built on it."
+          ],
+          "reflection": "How would you weigh a private vision against a public office when both claim to speak for Jesus?",
+          "section": "Mary Magdalene and the Gospel of Mary"
+        },
+        {
+          "title": "What 'Gnostic' Actually Means",
+          "label": "Historical context",
+          "paragraphs": [
+            "The word gnostic comes from the Greek word for knowledge, gnosis. In the second and third centuries it was used for people and movements that claimed a special saving knowledge. But 'Gnosticism' was not one religion with one handbook. It was a family of Christian, Jewish, and Hellenistic currents that shared certain family resemblances: a divine spark in the human person, a material world that is flawed or confusing, and a revealer who awakens the spark.",
+            "The word is also contested. Some scholars prefer to speak of 'gnostic movements' or specific groups such as Valentinians and Sethians, because 'Gnosticism' can make diverse texts look more uniform than they are. Not every text at Nag Hammadi is Gnostic. Not every Gnostic text despises the body. The label is a tool, not a verdict. Used carelessly, it becomes a way of dismissing texts as weird; used carefully, it helps describe a set of questions ancient writers were asking.",
+            "For a reader of Jesus texts, the key question is soteriology: what saves? Canonical Christianity generally centers on the cross, resurrection, faith, baptism, and a life of love. Gnostic texts often center on awakening to an identity hidden from the world. The two can overlap, but they are not interchangeable. Keeping that distinction clear prevents the common mistake of treating any mystical language as automatically Gnostic."
+          ],
+          "reflection": "Why is it risky to treat all 'mystical' or 'secret' texts as one single thing called Gnosticism?",
+          "section": "The Nag Hammadi World"
+        },
+        {
+          "title": "The Nag Hammadi Library: A Library in the Sand",
+          "label": "Historical context",
+          "paragraphs": [
+            "In 1945 a farmer and his family found a large jar near Nag Hammadi in Egypt. Inside were thirteen codices containing more than fifty texts, many of them Christian, Jewish, or Hermetic works that had been lost to ordinary church history. The collection includes the Gospel of Thomas, the Gospel of Philip, the Gospel of Mary, the Apocryphon of John, and the Hypostasis of the Archons. It is one of the most important archaeological discoveries for understanding late antiquity.",
+            "The texts were copied in the fourth century, but many were composed much earlier. A codex found in Egypt does not automatically prove that a saying goes back to Jesus, any more than a late manuscript of Matthew provesMatthew was written in the fourth century. Dating the copy and dating the tradition are different tasks. Scholars compare language, style, parallels, and theological development to estimate when the underlying material took shape.",
+            "The library changed the conversation because it gave direct access to voices that had mostly survived in the writings of opponents. Before Nag Hammadi, many people knew Gnosticism through Irenaeus and other critics. After the discovery, the texts could speak for themselves. That does not make every claim in themtrue or every canonical claim obsolete. It means the map of early Christianity became more complicated and more interesting."
+          ],
+          "reflection": "What is the difference between dating a manuscript and dating the traditions inside it?",
+          "section": "The Nag Hammadi World"
+        },
+        {
+          "title": "Docetism, Valentinus and the Many Faces of Gnosticism",
+          "label": "Historical context",
+          "paragraphs": [
+            "One charge leveled against some Gnostic Christians was docetism: the claim that Jesus only seemed to have a real body and only seemed to suffer. The word comes from the Greek for 'seem.' Irenaeus and others attacked this view because it undermined the incarnation and the cross. The charge was sometimes applied broadly, but the surviving texts show a range of positions. Some deny a real human body; others insist on a spiritual body that is still real in its own order.",
+            "Valentinus, a teacher active in Rome in the second century, built an elaborate Christian mythology of realms, emanations, and a fallen wisdom. His followers produced texts like the Gospel of Philip and the Gospel of Truth. They used Scripture, baptism, and the cross, but interpreted them through a drama of separation and return. To outsiders this looked like Greek philosophy baptized; to insiders it was a way of holding divine transcendence and human longing together.",
+            "Sethian texts such as the Apocryphon of John tell a different story, with a high God, a mistaken lower creator, and the descent of a revealer who awakens humanity from ignorance. The details vary dramatically. This is why a single sentence like 'Gnostics hated the body' is unsafe. A better summary: many Gnostic texts treat the visible world as a problem to be interpreted, and Jesus as the key that decodes it."
+          ],
+          "reflection": "What does 'docetism' claim, and why did early church writers consider it dangerous?",
+          "section": "The Nag Hammadi World"
+        },
+        {
+          "title": "How the Canon Took Shape",
+          "label": "Historical context",
+          "paragraphs": [
+            "The New Testament was not dropped from the sky as a finished list. Churches received and used many writings: the four gospels, Paul's letters, the Acts, Revelation, and a number of other gospels and apocalypses. By the fourth century, bishops and councils increasingly recognized a core collection that matched apostolic origin, widespread use, and consistency with the rule of faith. The process was gradual, local at first, and often contested at the edges.",
+            "Texts like Thomas, Philip, and Mary were known to some Christian communities but were not included in the canon. That does not mean they were all invented yesterday or that every copy was heretical. It means the churches that defined the canon did not judge them suitable as public Scripture read in worship. Sometimes the reason was date, sometimes authorship, sometimes theology, sometimes simply lack of broad use.",
+            "For a modern reader, 'canon' and 'apocrypha' are not synonyms for 'true' and 'false.' They are categories about reception and authority. The canonical gospels remain the baseline for Christian liturgy and doctrine. The Gnostic texts remain priceless evidence of other ways ancient people imagined Jesus, salvation, and the self. Reading both with clear labels is more honest than pretending either set is simple."
+          ],
+          "reflection": "Why is it more accurate to say a book was 'recognized' as canonical than 'chosen' by a single vote?",
+          "section": "The Nag Hammadi World"
+        },
+        {
+          "title": "Reading Without Sensationalism",
+          "label": "Interpretation",
+          "paragraphs": [
+            "Popular culture loves a secret: the real Jesus, the lost wife, the hidden gospel that overturns everything. That excitement can be harmless curiosity, but it can also flatten ancient texts into conspiracy stories. The first discipline is to let a text say what it actually says. Thomas does not narrate a scandalous life of Jesus. Philip does not prove a hidden marriage. Mary does not settle every question about women in ministry. Each text offers something narrower and stranger.",
+            "The second discipline is to distinguish description from endorsement. Saying 'this community believed such and such' is not the same as believing it yourself. A historical summary can be fair to a text without adopting its metaphysics. Likewise, noting that a canonical gospel makes a claim is not the same as proving that claim historically. Both kinds of reading require intellectual honesty about where the writer stands.",
+            "The third discipline is to keep humor and proportion. Ancient writers argued about real things, but the modern internet rewards certainty and outrage. A reflective reader can say: this is interesting, this is difficult, this is not settled, and I want to sit with it. That posture is not weak. It is the only posture that lets the material teach you something before you turn it into a weapon."
+          ],
+          "reflection": "Which sensational claim about Jesus have you heard, and what would a careful reading ask instead?",
+          "section": "Reading With Discernment"
+        },
+        {
+          "title": "Four Questions for Any Gospel",
+          "label": "Interpretation",
+          "paragraphs": [
+            "When you sit down with a text about Jesus, four questions help. First: what kind of writing is this — narrative, sayings collection, dialogue, apocalypse, or theological reflection? Second: what does it say about Jesus' body, suffering, and resurrection? Third: what does it say saves a person — faith, knowledge, ritual, awakening, mercy, or some combination? Fourth: who is allowed to know and teach, and how does the text treat women, outsiders, and leaders?",
+            "Apply those questions to Mark and then to Thomas and the contrast is immediate. Mark gives a story, a cross, an empty tomb, and a mixed group of followers who are often slow to understand. Thomas gives sayings, no passion, knowledge as recognition, and a teacher who praises the ones who have understood the hidden point. Neither reading is complete if you ignore the form of the writing. A poem and a trial transcript do not answer the same way.",
+            "These questions are not a filter for discarding texts. They are a way of listening for the shape of each witness. The goal is not to make every document agree. It is to know exactly where they differ so your own faith or curiosity can be examined rather than assumed. That is what discernment means in this app: not suspicion of everything, but clarity about everything."
+          ],
+          "reflection": "Pick one text you have read here and answer all four questions in a few sentences.",
+          "section": "Reading With Discernment"
+        },
+        {
+          "title": "Journaling Your Own Reading",
+          "label": "Interpretation",
+          "paragraphs": [
+            "This app is built for slow reading, not speed. Each chapter ends with one question. You do not need a clever answer. A good journal entry often starts with a reaction: I expected X, but the text said Y. Or: this line comforts me, and I do not know why. Or: I distrust this text because it seems to make the body unimportant. Honest first reactions are better than polished conclusions.",
+            "Try writing in three passes. First, what did the text actually say? Second, what did I feel about it? Third, what question remains? Keeping those separate prevents a feeling from masquerading as an interpretation. If a chapter disturbed you, name the exact sentence that did it. If a chapter felt familiar, name the assumption it matched. Over time you will begin to see your own reading habits.",
+            "You can also build a small comparison table of your own: canonical gospels, Thomas, Philip, Mary. Columns might be 'Jesus' body', 'what saves', 'who teaches', and 'tone'. Fill one cell at a time. The point is not to produce a thesis. It is to notice that the ancient witnesses are diverse, and that your own place among them can be examined with the same care you bring to the texts."
+          ],
+          "reflection": "What is one assumption about Jesus that this app has complicated for you?",
+          "section": "Reading With Discernment"
+        }
+      ]
+    }
+  ]
+}
